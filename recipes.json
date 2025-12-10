@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "image": "",
+    "ingredients": [
+      "1 cup all-purpose flour",
+      "2 tablespoons sugar",
+      "1 teaspoon baking powder",
+      "1/2 teaspoon salt",
+      "1 cup milk",
+      "1 egg",
+      "2 tablespoons melted butter"
+    ],
+    "prepTime": "15 mins",
+    "servings": "2",
+    "steps": [
+      "In a bowl, whisk dry ingredients together.",
+      "Add milk, egg, and melted butter; whisk until smooth.",
+      "Heat a skillet and pour 1/4 cup batter for each pancake.",
+      "Cook until bubbles form, flip and cook until golden."
+    ],
+    "title": "Simple Pancakes"
+  },
+  {
+    "id": "e89ae141-5305-4639-8a14-a314d8880114",
+    "image": "/uploads/e0c810fde8344ab18c678a5cee506c96_test-upload.jpg",
+    "ingredients": [
+      "1 cup flour",
+      "1 egg",
+      "1 cup milk"
+    ],
+    "prepTime": "10m",
+    "servings": "2",
+    "steps": [
+      "Mix",
+      "Cook"
+    ],
+    "title": "Test Pancakes (e2e)"
+  },
+  {
+    "id": "ca2fd260-f6a5-4850-8447-cbfea5162232",
+    "image": "/uploads/719bee5d1987496ea41212ffa617a817_test-upload.jpg",
+    "ingredients": [
+      "1 cup flour",
+      "1 egg",
+      "1 cup milk"
+    ],
+    "prepTime": "10m",
+    "servings": "2",
+    "steps": [
+      "Mix",
+      "Cook"
+    ],
+    "title": "Test Pancakes (e2e)"
+  }
+]

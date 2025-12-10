@@ -1,0 +1,16 @@
+{
+  "id": "e89ae141-5305-4639-8a14-a314d8880114",
+  "image": "/uploads/e0c810fde8344ab18c678a5cee506c96_test-upload.jpg",
+  "ingredients": [
+    "1 cup flour",
+    "1 egg",
+    "1 cup milk"
+  ],
+  "prepTime": "10m",
+  "servings": "2",
+  "steps": [
+    "Mix",
+    "Cook"
+  ],
+  "title": "Test Pancakes (e2e)"
+}
